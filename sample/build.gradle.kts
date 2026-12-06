@@ -5,7 +5,11 @@ plugins {
 
 android {
   namespace = "de.nilsdruyen.snappysample"
-  compileSdk = libs.versions.androidconfig.compileSdk.get().toInt()
+  compileSdk {
+    version = release(libs.versions.androidconfig.compileSdk.get().toInt()) {
+      minorApiLevel = libs.versions.androidconfig.compileSdkMinor.get().toInt()
+    }
+  }
   defaultConfig {
     applicationId = "de.nilsdruyen.snappysample"
     minSdk = libs.versions.androidconfig.minSdk.get().toInt()

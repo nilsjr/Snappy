@@ -1,7 +1,8 @@
 [versions]
 androidGradle = "9.5.3"
 androidconfig-compileSdk = "37"
-androidconfig-minSdk = "23"
+androidconfig-compileSdkMinor = "1"
+androidconfig-minSdk = "24"
 androidconfig-targetSdk = "36"
 androidxCore = "1.19.1"
 androidxLifecycle = "2.11.1"
