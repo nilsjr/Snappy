@@ -24,7 +24,9 @@ implementation("de.nilsdruyen.snappy:snappy:0.0.1")
 ## Requirements
 
 - AndroidX
-- MinSdk 21
+- MinSdk 24
+
+> **Note:** The minimum SDK is now 24 on `develop` because Compose 1.13 and CameraX 1.7 require it. The next release will drop support for API levels below 24.
 
 ---
 
