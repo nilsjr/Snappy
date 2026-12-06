@@ -9,7 +9,11 @@ plugins {
 
 android {
   namespace = "de.nilsdruyen.snappy"
-  compileSdk = libs.versions.androidconfig.compileSdk.get().toInt()
+  compileSdk {
+    version = release(libs.versions.androidconfig.compileSdk.get().toInt()) {
+      minorApiLevel = libs.versions.androidconfig.compileSdkMinor.get().toInt()
+    }
+  }
   resourcePrefix = "snappy"
   defaultConfig {
     minSdk = libs.versions.androidconfig.minSdk.get().toInt()
