@@ -6,12 +6,14 @@
     ':automergeDigest',
     ':automergeBranch',
   ],
-  dependencyDashboard: false,
+  dependencyDashboard: {
+    enabled: false,
+  },
   baseBranchPatterns: [
-    'develop'
+    'develop',
   ],
   schedule: [
-    'before 5am on saturday'
+    'before 5am on saturday',
   ],
   packageRules: [
     {
@@ -19,16 +21,16 @@
       matchPackageNames: [
         '/^org.jetbrains.kotlin/',
         '/^com.google.devtools.ksp/',
-        '/^androidx.compose.compiler/'
-      ]
+        '/^androidx.compose.compiler/',
+      ],
     },
     {
       description: 'Automerge non-major updates',
       matchUpdateTypes: [
         'patch',
-        'minor'
+        'minor',
       ],
-      automerge: true
-    }
-  ]
+      automerge: true,
+    },
+  ],
 }
